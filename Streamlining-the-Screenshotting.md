@@ -1,4 +1,3 @@
-# Streamlining the Screenshot 
 _Various screenshot methods, and automating the transfer process between dom0 and VM's in Qubes OS._
 
 ***
