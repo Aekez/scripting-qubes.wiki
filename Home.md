@@ -7,7 +7,7 @@ Coding is not my profession, and I do not lay claim to any advanced insight of s
 ### Wiki Methodology 
 The approach here is scientific, with the goal to error out mistakes and smooth the scripts over time, a process which by all means may very well extend far into the future. If you find anything that needs correcting, then you're more than welcome to point it out or submit a fix. Any wiki contributions will have their credit due, feel free to add your own name to any contributions. The purpose here is to help others, as well as curiosity for further learning. I'm not laying claim on any ownership.  
 
-_This page is as of mid february, 2018, very new. Very little has been done so far. Currently this page is all that has been done. This may prove to be a time demanding process stretched into the future, due to exams and real life work taking up time._
+_This page is as of mid February, 2018, very new. Very little has been done so far. This may prove to be a time demanding process stretched into the future, due to exams and real life work taking up time._
 
 
 ***
