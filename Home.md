@@ -27,8 +27,8 @@ _This page is as of mid February, 2018, very new. Very little has been done so f
 
 ## Specific Projects
 _A combination of multiple of scripts and methods._
-- QubesTV
-- QubesNAS _(Work postponed further into the future. Inspired by Joanna's recent Qubes to Qubes Air security methodology)._
+- [QubesTV](https://github.com/Aekez/scripting-qubes/wiki/QubesTV)
+- [QubesNAS](https://github.com/Aekez/scripting-qubes/wiki/QubesNAS)
 
 
 ***
