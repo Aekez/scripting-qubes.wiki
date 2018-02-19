@@ -40,7 +40,7 @@ _Single scripts and methods, smaller tools to get tasks done._
 - Swapping around window positions from multiple monitor setups, while also swapping the sound output accordingly.
 - Fixing screen resolution at boot.
 - Scripting your physical keyboard keys.
-- Streamlining the Screenshot transfer process between dom0 and VM's in Qubes OS.
+- [Streamlining the screenshotting between dom0 and AppVM's](https://github.com/Aekez/scripting-qubes/wiki/Streamlining-the-Screenshotting)
 - Delay an AppVM startup at Qubes boot.
 - more to be announced.
 
